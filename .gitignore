@@ -1,0 +1,17 @@
+# Ignore node dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+*.env
+!*.env.example
+
+# Logs
+logs
+*.log
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
